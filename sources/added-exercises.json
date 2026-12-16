@@ -1,0 +1,1394 @@
+[
+  {
+    "name": "上斜杠铃卧推",
+    "id": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+    "images": [
+      "Barbell_Incline_Bench_Press_-_Medium_Grip/0.jpg",
+      "Barbell_Incline_Bench_Press_-_Medium_Grip/1.jpg"
+    ]
+  },
+  {
+    "name": "下斜杠铃卧推",
+    "id": "Decline_Barbell_Bench_Press",
+    "images": [
+      "Decline_Barbell_Bench_Press/0.jpg",
+      "Decline_Barbell_Bench_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "平板哑铃卧推",
+    "id": "Dumbbell_Bench_Press",
+    "images": [
+      "Dumbbell_Bench_Press/0.jpg",
+      "Dumbbell_Bench_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "下斜哑铃卧推",
+    "id": "Decline_Dumbbell_Bench_Press",
+    "images": [
+      "Decline_Dumbbell_Bench_Press/0.jpg",
+      "Decline_Dumbbell_Bench_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "中立握哑铃卧推",
+    "id": "Dumbbell_Bench_Press_with_Neutral_Grip",
+    "images": [
+      "Dumbbell_Bench_Press_with_Neutral_Grip/0.jpg",
+      "Dumbbell_Bench_Press_with_Neutral_Grip/1.jpg"
+    ]
+  },
+  {
+    "name": "平板哑铃飞鸟",
+    "id": "Dumbbell_Flyes",
+    "images": [
+      "Dumbbell_Flyes/0.jpg",
+      "Dumbbell_Flyes/1.jpg"
+    ]
+  },
+  {
+    "name": "上斜哑铃飞鸟",
+    "id": "Incline_Dumbbell_Flyes",
+    "images": [
+      "Incline_Dumbbell_Flyes/0.jpg",
+      "Incline_Dumbbell_Flyes/1.jpg"
+    ]
+  },
+  {
+    "name": "下斜哑铃飞鸟",
+    "id": "Decline_Dumbbell_Flyes",
+    "images": [
+      "Decline_Dumbbell_Flyes/0.jpg",
+      "Decline_Dumbbell_Flyes/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃上拉",
+    "id": "Bent-Arm_Dumbbell_Pullover",
+    "images": [
+      "Bent-Arm_Dumbbell_Pullover/0.jpg",
+      "Bent-Arm_Dumbbell_Pullover/1.jpg"
+    ]
+  },
+  {
+    "name": "史密斯平板卧推",
+    "id": "Smith_Machine_Bench_Press",
+    "images": [
+      "Smith_Machine_Bench_Press/0.jpg",
+      "Smith_Machine_Bench_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "史密斯上斜卧推",
+    "id": "Smith_Machine_Incline_Bench_Press",
+    "images": [
+      "Smith_Machine_Incline_Bench_Press/0.jpg",
+      "Smith_Machine_Incline_Bench_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "史密斯下斜卧推",
+    "id": "Smith_Machine_Decline_Press",
+    "images": [
+      "Smith_Machine_Decline_Press/0.jpg",
+      "Smith_Machine_Decline_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "挂片平板推胸",
+    "id": "Leverage_Chest_Press",
+    "images": [
+      "Leverage_Chest_Press/0.jpg",
+      "Leverage_Chest_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "挂片下斜推胸",
+    "id": "Leverage_Decline_Chest_Press",
+    "images": [
+      "Leverage_Decline_Chest_Press/0.jpg",
+      "Leverage_Decline_Chest_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "挂片上斜推胸",
+    "id": "Leverage_Incline_Chest_Press",
+    "images": [
+      "Leverage_Incline_Chest_Press/0.jpg",
+      "Leverage_Incline_Chest_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索推胸",
+    "id": "Cable_Chest_Press",
+    "images": [
+      "Cable_Chest_Press/0.jpg",
+      "Cable_Chest_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "上斜绳索推胸",
+    "id": "Incline_Cable_Chest_Press",
+    "images": [
+      "Incline_Cable_Chest_Press/0.jpg",
+      "Incline_Cable_Chest_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "上斜绳索飞鸟",
+    "id": "Incline_Cable_Flye",
+    "images": [
+      "Incline_Cable_Flye/0.jpg",
+      "Incline_Cable_Flye/1.jpg"
+    ]
+  },
+  {
+    "name": "平板绳索飞鸟",
+    "id": "Flat_Bench_Cable_Flyes",
+    "images": [
+      "Flat_Bench_Cable_Flyes/0.jpg",
+      "Flat_Bench_Cable_Flyes/1.jpg"
+    ]
+  },
+  {
+    "name": "低位绳索夹胸",
+    "id": "Low_Cable_Crossover",
+    "images": [
+      "Low_Cable_Crossover/0.jpg",
+      "Low_Cable_Crossover/1.jpg"
+    ]
+  },
+  {
+    "name": "单臂绳索夹胸",
+    "id": "Single-Arm_Cable_Crossover",
+    "images": [
+      "Single-Arm_Cable_Crossover/0.jpg",
+      "Single-Arm_Cable_Crossover/1.jpg"
+    ]
+  },
+  {
+    "name": "俯卧撑",
+    "id": "Pushups",
+    "images": [
+      "Pushups/0.jpg",
+      "Pushups/1.jpg"
+    ]
+  },
+  {
+    "name": "上斜俯卧撑",
+    "id": "Incline_Push-Up",
+    "images": [
+      "Incline_Push-Up/0.jpg",
+      "Incline_Push-Up/1.jpg"
+    ]
+  },
+  {
+    "name": "下斜俯卧撑",
+    "id": "Decline_Push-Up",
+    "images": [
+      "Decline_Push-Up/0.jpg",
+      "Decline_Push-Up/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃地板卧推",
+    "id": "Dumbbell_Floor_Press",
+    "images": [
+      "Dumbbell_Floor_Press/0.jpg",
+      "Dumbbell_Floor_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "杠铃片夹胸推",
+    "id": "Svend_Press",
+    "images": [
+      "Svend_Press/0.jpg",
+      "Svend_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "传统硬拉",
+    "id": "Barbell_Deadlift",
+    "images": [
+      "Barbell_Deadlift/0.jpg",
+      "Barbell_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "相扑硬拉",
+    "id": "Sumo_Deadlift",
+    "images": [
+      "Sumo_Deadlift/0.jpg",
+      "Sumo_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "六角杠硬拉",
+    "id": "Trap_Bar_Deadlift",
+    "images": [
+      "Trap_Bar_Deadlift/0.jpg",
+      "Trap_Bar_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "架上硬拉",
+    "id": "Rack_Pulls",
+    "images": [
+      "Rack_Pulls/0.jpg",
+      "Rack_Pulls/1.jpg"
+    ]
+  },
+  {
+    "name": "反握引体向上",
+    "id": "Chin-Up",
+    "images": [
+      "Chin-Up/0.jpg",
+      "Chin-Up/1.jpg"
+    ]
+  },
+  {
+    "name": "负重引体向上",
+    "id": "Weighted_Pull_Ups",
+    "images": [
+      "Weighted_Pull_Ups/0.jpg",
+      "Weighted_Pull_Ups/1.jpg"
+    ]
+  },
+  {
+    "name": "弹力带辅助引体",
+    "id": "Band_Assisted_Pull-Up",
+    "images": [
+      "Band_Assisted_Pull-Up/0.jpg",
+      "Band_Assisted_Pull-Up/1.jpg"
+    ]
+  },
+  {
+    "name": "窄握引体向上",
+    "id": "V-Bar_Pullup",
+    "images": [
+      "V-Bar_Pullup/0.jpg",
+      "V-Bar_Pullup/1.jpg"
+    ]
+  },
+  {
+    "name": "反向划船",
+    "id": "Inverted_Row",
+    "images": [
+      "Inverted_Row/0.jpg",
+      "Inverted_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "窄握高位下拉",
+    "id": "Close-Grip_Front_Lat_Pulldown",
+    "images": [
+      "Close-Grip_Front_Lat_Pulldown/0.jpg",
+      "Close-Grip_Front_Lat_Pulldown/1.jpg"
+    ]
+  },
+  {
+    "name": "反握高位下拉",
+    "id": "Underhand_Cable_Pulldowns",
+    "images": [
+      "Underhand_Cable_Pulldowns/0.jpg",
+      "Underhand_Cable_Pulldowns/1.jpg"
+    ]
+  },
+  {
+    "name": "对握高位下拉",
+    "id": "V-Bar_Pulldown",
+    "images": [
+      "V-Bar_Pulldown/0.jpg",
+      "V-Bar_Pulldown/1.jpg"
+    ]
+  },
+  {
+    "name": "单臂高位下拉",
+    "id": "One_Arm_Lat_Pulldown",
+    "images": [
+      "One_Arm_Lat_Pulldown/0.jpg",
+      "One_Arm_Lat_Pulldown/1.jpg"
+    ]
+  },
+  {
+    "name": "直臂下压",
+    "id": "Straight-Arm_Pulldown",
+    "images": [
+      "Straight-Arm_Pulldown/0.jpg",
+      "Straight-Arm_Pulldown/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索直臂下压",
+    "id": "Rope_Straight-Arm_Pulldown",
+    "images": [
+      "Rope_Straight-Arm_Pulldown/0.jpg",
+      "Rope_Straight-Arm_Pulldown/1.jpg"
+    ]
+  },
+  {
+    "name": "单臂哑铃划船",
+    "id": "One-Arm_Dumbbell_Row",
+    "images": [
+      "One-Arm_Dumbbell_Row/0.jpg",
+      "One-Arm_Dumbbell_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "双手哑铃划船",
+    "id": "Bent_Over_Two-Dumbbell_Row",
+    "images": [
+      "Bent_Over_Two-Dumbbell_Row/0.jpg",
+      "Bent_Over_Two-Dumbbell_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "上斜凳哑铃划船",
+    "id": "Dumbbell_Incline_Row",
+    "images": [
+      "Dumbbell_Incline_Row/0.jpg",
+      "Dumbbell_Incline_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "反握杠铃划船",
+    "id": "Reverse_Grip_Bent-Over_Rows",
+    "images": [
+      "Reverse_Grip_Bent-Over_Rows/0.jpg",
+      "Reverse_Grip_Bent-Over_Rows/1.jpg"
+    ]
+  },
+  {
+    "name": "史密斯划船",
+    "id": "Smith_Machine_Bent_Over_Row",
+    "images": [
+      "Smith_Machine_Bent_Over_Row/0.jpg",
+      "Smith_Machine_Bent_Over_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "T杠划船",
+    "id": "T-Bar_Row_with_Handle",
+    "images": [
+      "T-Bar_Row_with_Handle/0.jpg",
+      "T-Bar_Row_with_Handle/1.jpg"
+    ]
+  },
+  {
+    "name": "胸托T杠划船",
+    "id": "Lying_T-Bar_Row",
+    "images": [
+      "Lying_T-Bar_Row/0.jpg",
+      "Lying_T-Bar_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "挂片分动划船",
+    "id": "Leverage_Iso_Row",
+    "images": [
+      "Leverage_Iso_Row/0.jpg",
+      "Leverage_Iso_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "单臂绳索划船",
+    "id": "Seated_One-arm_Cable_Pulley_Rows",
+    "images": [
+      "Seated_One-arm_Cable_Pulley_Rows/0.jpg",
+      "Seated_One-arm_Cable_Pulley_Rows/1.jpg"
+    ]
+  },
+  {
+    "name": "高位绳索划船",
+    "id": "Elevated_Cable_Rows",
+    "images": [
+      "Elevated_Cable_Rows/0.jpg",
+      "Elevated_Cable_Rows/1.jpg"
+    ]
+  },
+  {
+    "name": "悬挂划船",
+    "id": "Suspended_Row",
+    "images": [
+      "Suspended_Row/0.jpg",
+      "Suspended_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "单臂壶铃划船",
+    "id": "One-Arm_Kettlebell_Row",
+    "images": [
+      "One-Arm_Kettlebell_Row/0.jpg",
+      "One-Arm_Kettlebell_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "上斜凳杠铃划船",
+    "id": "Incline_Bench_Pull",
+    "images": [
+      "Incline_Bench_Pull/0.jpg",
+      "Incline_Bench_Pull/1.jpg"
+    ]
+  },
+  {
+    "name": "站姿杠铃推举",
+    "id": "Standing_Military_Press",
+    "images": [
+      "Standing_Military_Press/0.jpg",
+      "Standing_Military_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "坐姿杠铃推举",
+    "id": "Seated_Barbell_Military_Press",
+    "images": [
+      "Seated_Barbell_Military_Press/0.jpg",
+      "Seated_Barbell_Military_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "杠铃翻站推举",
+    "id": "Clean_and_Press",
+    "images": [
+      "Clean_and_Press/0.jpg",
+      "Clean_and_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "阿诺德推举",
+    "id": "Arnold_Dumbbell_Press",
+    "images": [
+      "Arnold_Dumbbell_Press/0.jpg",
+      "Arnold_Dumbbell_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "器械推肩",
+    "id": "Machine_Shoulder_Military_Press",
+    "images": [
+      "Machine_Shoulder_Military_Press/0.jpg",
+      "Machine_Shoulder_Military_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "挂片推肩",
+    "id": "Leverage_Shoulder_Press",
+    "images": [
+      "Leverage_Shoulder_Press/0.jpg",
+      "Leverage_Shoulder_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "史密斯推肩",
+    "id": "Smith_Machine_Overhead_Shoulder_Press",
+    "images": [
+      "Smith_Machine_Overhead_Shoulder_Press/0.jpg",
+      "Smith_Machine_Overhead_Shoulder_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索推肩",
+    "id": "Cable_Shoulder_Press",
+    "images": [
+      "Cable_Shoulder_Press/0.jpg",
+      "Cable_Shoulder_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "站姿哑铃推肩",
+    "id": "Standing_Dumbbell_Press",
+    "images": [
+      "Standing_Dumbbell_Press/0.jpg",
+      "Standing_Dumbbell_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "坐姿哑铃侧平举",
+    "id": "Seated_Side_Lateral_Raise",
+    "images": [
+      "Seated_Side_Lateral_Raise/0.jpg",
+      "Seated_Side_Lateral_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "单臂绳索侧平举",
+    "id": "Standing_Low-Pulley_Deltoid_Raise",
+    "images": [
+      "Standing_Low-Pulley_Deltoid_Raise/0.jpg",
+      "Standing_Low-Pulley_Deltoid_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "坐姿绳索侧平举",
+    "id": "Cable_Seated_Lateral_Raise",
+    "images": [
+      "Cable_Seated_Lateral_Raise/0.jpg",
+      "Cable_Seated_Lateral_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃前平举",
+    "id": "Front_Dumbbell_Raise",
+    "images": [
+      "Front_Dumbbell_Raise/0.jpg",
+      "Front_Dumbbell_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索前平举",
+    "id": "Front_Cable_Raise",
+    "images": [
+      "Front_Cable_Raise/0.jpg",
+      "Front_Cable_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "杠铃片前平举",
+    "id": "Front_Plate_Raise",
+    "images": [
+      "Front_Plate_Raise/0.jpg",
+      "Front_Plate_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索反向飞鸟",
+    "id": "Cable_Rear_Delt_Fly",
+    "images": [
+      "Cable_Rear_Delt_Fly/0.jpg",
+      "Cable_Rear_Delt_Fly/1.jpg"
+    ]
+  },
+  {
+    "name": "坐姿俯身哑铃飞鸟",
+    "id": "Seated_Bent-Over_Rear_Delt_Raise",
+    "images": [
+      "Seated_Bent-Over_Rear_Delt_Raise/0.jpg",
+      "Seated_Bent-Over_Rear_Delt_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "上斜凳俯卧哑铃飞鸟",
+    "id": "Reverse_Flyes",
+    "images": [
+      "Reverse_Flyes/0.jpg",
+      "Reverse_Flyes/1.jpg"
+    ]
+  },
+  {
+    "name": "杠铃后束划船",
+    "id": "Barbell_Rear_Delt_Row",
+    "images": [
+      "Barbell_Rear_Delt_Row/0.jpg",
+      "Barbell_Rear_Delt_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "杠铃直立划船",
+    "id": "Upright_Barbell_Row",
+    "images": [
+      "Upright_Barbell_Row/0.jpg",
+      "Upright_Barbell_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索直立划船",
+    "id": "Upright_Cable_Row",
+    "images": [
+      "Upright_Cable_Row/0.jpg",
+      "Upright_Cable_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "史密斯直立划船",
+    "id": "Smith_Machine_Upright_Row",
+    "images": [
+      "Smith_Machine_Upright_Row/0.jpg",
+      "Smith_Machine_Upright_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃直立划船",
+    "id": "Standing_Dumbbell_Upright_Row",
+    "images": [
+      "Standing_Dumbbell_Upright_Row/0.jpg",
+      "Standing_Dumbbell_Upright_Row/1.jpg"
+    ]
+  },
+  {
+    "name": "挂片耸肩",
+    "id": "Leverage_Shrug",
+    "images": [
+      "Leverage_Shrug/0.jpg",
+      "Leverage_Shrug/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索耸肩",
+    "id": "Cable_Shrugs",
+    "images": [
+      "Cable_Shrugs/0.jpg",
+      "Cable_Shrugs/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索肩外旋",
+    "id": "External_Rotation_with_Cable",
+    "images": [
+      "External_Rotation_with_Cable/0.jpg",
+      "External_Rotation_with_Cable/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索肩内旋",
+    "id": "Cable_Internal_Rotation",
+    "images": [
+      "Cable_Internal_Rotation/0.jpg",
+      "Cable_Internal_Rotation/1.jpg"
+    ]
+  },
+  {
+    "name": "窄握杠铃卧推",
+    "id": "Close-Grip_Barbell_Bench_Press",
+    "images": [
+      "Close-Grip_Barbell_Bench_Press/0.jpg",
+      "Close-Grip_Barbell_Bench_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "史密斯窄握卧推",
+    "id": "Smith_Machine_Close-Grip_Bench_Press",
+    "images": [
+      "Smith_Machine_Close-Grip_Bench_Press/0.jpg",
+      "Smith_Machine_Close-Grip_Bench_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "直杆下压",
+    "id": "Triceps_Pushdown",
+    "images": [
+      "Triceps_Pushdown/0.jpg",
+      "Triceps_Pushdown/1.jpg"
+    ]
+  },
+  {
+    "name": "V杆下压",
+    "id": "Triceps_Pushdown_-_V-Bar_Attachment",
+    "images": [
+      "Triceps_Pushdown_-_V-Bar_Attachment/0.jpg",
+      "Triceps_Pushdown_-_V-Bar_Attachment/1.jpg"
+    ]
+  },
+  {
+    "name": "反握下压",
+    "id": "Reverse_Grip_Triceps_Pushdown",
+    "images": [
+      "Reverse_Grip_Triceps_Pushdown/0.jpg",
+      "Reverse_Grip_Triceps_Pushdown/1.jpg"
+    ]
+  },
+  {
+    "name": "单臂绳索下压",
+    "id": "Cable_One_Arm_Tricep_Extension",
+    "images": [
+      "Cable_One_Arm_Tricep_Extension/0.jpg",
+      "Cable_One_Arm_Tricep_Extension/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索过顶臂屈伸",
+    "id": "Cable_Rope_Overhead_Triceps_Extension",
+    "images": [
+      "Cable_Rope_Overhead_Triceps_Extension/0.jpg",
+      "Cable_Rope_Overhead_Triceps_Extension/1.jpg"
+    ]
+  },
+  {
+    "name": "站姿杠铃臂屈伸",
+    "id": "Standing_Overhead_Barbell_Triceps_Extension",
+    "images": [
+      "Standing_Overhead_Barbell_Triceps_Extension/0.jpg",
+      "Standing_Overhead_Barbell_Triceps_Extension/1.jpg"
+    ]
+  },
+  {
+    "name": "仰卧杠铃臂屈伸",
+    "id": "Lying_Triceps_Press",
+    "images": [
+      "Lying_Triceps_Press/0.jpg",
+      "Lying_Triceps_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "仰卧哑铃臂屈伸",
+    "id": "Lying_Dumbbell_Tricep_Extension",
+    "images": [
+      "Lying_Dumbbell_Tricep_Extension/0.jpg",
+      "Lying_Dumbbell_Tricep_Extension/1.jpg"
+    ]
+  },
+  {
+    "name": "下斜哑铃臂屈伸",
+    "id": "Decline_Dumbbell_Triceps_Extension",
+    "images": [
+      "Decline_Dumbbell_Triceps_Extension/0.jpg",
+      "Decline_Dumbbell_Triceps_Extension/1.jpg"
+    ]
+  },
+  {
+    "name": "器械臂屈伸",
+    "id": "Machine_Triceps_Extension",
+    "images": [
+      "Machine_Triceps_Extension/0.jpg",
+      "Machine_Triceps_Extension/1.jpg"
+    ]
+  },
+  {
+    "name": "坐姿器械下压",
+    "id": "Dip_Machine",
+    "images": [
+      "Dip_Machine/0.jpg",
+      "Dip_Machine/1.jpg"
+    ]
+  },
+  {
+    "name": "双杠臂屈伸（肱三头）",
+    "id": "Dips_-_Triceps_Version",
+    "images": [
+      "Dips_-_Triceps_Version/0.jpg",
+      "Dips_-_Triceps_Version/1.jpg"
+    ]
+  },
+  {
+    "name": "凳上反屈伸",
+    "id": "Bench_Dips",
+    "images": [
+      "Bench_Dips/0.jpg",
+      "Bench_Dips/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃后踢臂屈伸",
+    "id": "Tricep_Dumbbell_Kickback",
+    "images": [
+      "Tricep_Dumbbell_Kickback/0.jpg",
+      "Tricep_Dumbbell_Kickback/1.jpg"
+    ]
+  },
+  {
+    "name": "锤式弯举",
+    "id": "Hammer_Curls",
+    "images": [
+      "Hammer_Curls/0.jpg",
+      "Hammer_Curls/1.jpg"
+    ]
+  },
+  {
+    "name": "上斜哑铃弯举",
+    "id": "Incline_Dumbbell_Curl",
+    "images": [
+      "Incline_Dumbbell_Curl/0.jpg",
+      "Incline_Dumbbell_Curl/1.jpg"
+    ]
+  },
+  {
+    "name": "坐姿哑铃弯举",
+    "id": "Seated_Dumbbell_Curl",
+    "images": [
+      "Seated_Dumbbell_Curl/0.jpg",
+      "Seated_Dumbbell_Curl/1.jpg"
+    ]
+  },
+  {
+    "name": "交替哑铃弯举",
+    "id": "Dumbbell_Alternate_Bicep_Curl",
+    "images": [
+      "Dumbbell_Alternate_Bicep_Curl/0.jpg",
+      "Dumbbell_Alternate_Bicep_Curl/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃集中弯举",
+    "id": "Concentration_Curls",
+    "images": [
+      "Concentration_Curls/0.jpg",
+      "Concentration_Curls/1.jpg"
+    ]
+  },
+  {
+    "name": "曲杆弯举",
+    "id": "EZ-Bar_Curl",
+    "images": [
+      "EZ-Bar_Curl/0.jpg",
+      "EZ-Bar_Curl/1.jpg"
+    ]
+  },
+  {
+    "name": "反握杠铃弯举",
+    "id": "Reverse_Barbell_Curl",
+    "images": [
+      "Reverse_Barbell_Curl/0.jpg",
+      "Reverse_Barbell_Curl/1.jpg"
+    ]
+  },
+  {
+    "name": "牧师凳弯举",
+    "id": "Preacher_Curl",
+    "images": [
+      "Preacher_Curl/0.jpg",
+      "Preacher_Curl/1.jpg"
+    ]
+  },
+  {
+    "name": "器械牧师凳弯举",
+    "id": "Machine_Preacher_Curls",
+    "images": [
+      "Machine_Preacher_Curls/0.jpg",
+      "Machine_Preacher_Curls/1.jpg"
+    ]
+  },
+  {
+    "name": "器械弯举",
+    "id": "Machine_Bicep_Curl",
+    "images": [
+      "Machine_Bicep_Curl/0.jpg",
+      "Machine_Bicep_Curl/1.jpg"
+    ]
+  },
+  {
+    "name": "站姿绳索弯举",
+    "id": "Standing_Biceps_Cable_Curl",
+    "images": [
+      "Standing_Biceps_Cable_Curl/0.jpg",
+      "Standing_Biceps_Cable_Curl/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索锤式弯举",
+    "id": "Cable_Hammer_Curls_-_Rope_Attachment",
+    "images": [
+      "Cable_Hammer_Curls_-_Rope_Attachment/0.jpg",
+      "Cable_Hammer_Curls_-_Rope_Attachment/1.jpg"
+    ]
+  },
+  {
+    "name": "高位绳索弯举",
+    "id": "High_Cable_Curls",
+    "images": [
+      "High_Cable_Curls/0.jpg",
+      "High_Cable_Curls/1.jpg"
+    ]
+  },
+  {
+    "name": "杠铃腕弯举",
+    "id": "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench",
+    "images": [
+      "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench/0.jpg",
+      "Palms-Up_Barbell_Wrist_Curl_Over_A_Bench/1.jpg"
+    ]
+  },
+  {
+    "name": "杠铃反腕弯举",
+    "id": "Palms-Down_Wrist_Curl_Over_A_Bench",
+    "images": [
+      "Palms-Down_Wrist_Curl_Over_A_Bench/0.jpg",
+      "Palms-Down_Wrist_Curl_Over_A_Bench/1.jpg"
+    ]
+  },
+  {
+    "name": "哈克深蹲",
+    "id": "Hack_Squat",
+    "images": [
+      "Hack_Squat/0.jpg",
+      "Hack_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "窄距哈克深蹲",
+    "id": "Narrow_Stance_Hack_Squats",
+    "images": [
+      "Narrow_Stance_Hack_Squats/0.jpg",
+      "Narrow_Stance_Hack_Squats/1.jpg"
+    ]
+  },
+  {
+    "name": "史密斯深蹲",
+    "id": "Smith_Machine_Squat",
+    "images": [
+      "Smith_Machine_Squat/0.jpg",
+      "Smith_Machine_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "史密斯分腿蹲",
+    "id": "Smith_Single-Leg_Split_Squat",
+    "images": [
+      "Smith_Single-Leg_Split_Squat/0.jpg",
+      "Smith_Single-Leg_Split_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "杠铃前蹲",
+    "id": "Front_Barbell_Squat",
+    "images": [
+      "Front_Barbell_Squat/0.jpg",
+      "Front_Barbell_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "箱式深蹲",
+    "id": "Box_Squat",
+    "images": [
+      "Box_Squat/0.jpg",
+      "Box_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "宽距杠铃深蹲",
+    "id": "Wide_Stance_Barbell_Squat",
+    "images": [
+      "Wide_Stance_Barbell_Squat/0.jpg",
+      "Wide_Stance_Barbell_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "徒手深蹲",
+    "id": "Bodyweight_Squat",
+    "images": [
+      "Bodyweight_Squat/0.jpg",
+      "Bodyweight_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "高脚杯深蹲",
+    "id": "Goblet_Squat",
+    "images": [
+      "Goblet_Squat/0.jpg",
+      "Goblet_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃深蹲",
+    "id": "Dumbbell_Squat",
+    "images": [
+      "Dumbbell_Squat/0.jpg",
+      "Dumbbell_Squat/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃保加利亚分腿蹲",
+    "id": "Split_Squat_with_Dumbbells",
+    "images": [
+      "Split_Squat_with_Dumbbells/0.jpg",
+      "Split_Squat_with_Dumbbells/1.jpg"
+    ]
+  },
+  {
+    "name": "杠铃弓步蹲",
+    "id": "Barbell_Lunge",
+    "images": [
+      "Barbell_Lunge/0.jpg",
+      "Barbell_Lunge/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃弓步蹲",
+    "id": "Dumbbell_Lunges",
+    "images": [
+      "Dumbbell_Lunges/0.jpg",
+      "Dumbbell_Lunges/1.jpg"
+    ]
+  },
+  {
+    "name": "徒手行走弓步",
+    "id": "Bodyweight_Walking_Lunge",
+    "images": [
+      "Bodyweight_Walking_Lunge/0.jpg",
+      "Bodyweight_Walking_Lunge/1.jpg"
+    ]
+  },
+  {
+    "name": "窄距腿举",
+    "id": "Narrow_Stance_Leg_Press",
+    "images": [
+      "Narrow_Stance_Leg_Press/0.jpg",
+      "Narrow_Stance_Leg_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "单腿腿屈伸",
+    "id": "Single-Leg_Leg_Extension",
+    "images": [
+      "Single-Leg_Leg_Extension/0.jpg",
+      "Single-Leg_Leg_Extension/1.jpg"
+    ]
+  },
+  {
+    "name": "俯卧腿弯举",
+    "id": "Lying_Leg_Curls",
+    "images": [
+      "Lying_Leg_Curls/0.jpg",
+      "Lying_Leg_Curls/1.jpg"
+    ]
+  },
+  {
+    "name": "站姿腿弯举",
+    "id": "Standing_Leg_Curl",
+    "images": [
+      "Standing_Leg_Curl/0.jpg",
+      "Standing_Leg_Curl/1.jpg"
+    ]
+  },
+  {
+    "name": "罗马尼亚硬拉",
+    "id": "Romanian_Deadlift",
+    "images": [
+      "Romanian_Deadlift/0.jpg",
+      "Romanian_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "直腿硬拉",
+    "id": "Stiff-Legged_Barbell_Deadlift",
+    "images": [
+      "Stiff-Legged_Barbell_Deadlift/0.jpg",
+      "Stiff-Legged_Barbell_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃直腿硬拉",
+    "id": "Stiff-Legged_Dumbbell_Deadlift",
+    "images": [
+      "Stiff-Legged_Dumbbell_Deadlift/0.jpg",
+      "Stiff-Legged_Dumbbell_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "史密斯直腿硬拉",
+    "id": "Smith_Machine_Stiff-Legged_Deadlift",
+    "images": [
+      "Smith_Machine_Stiff-Legged_Deadlift/0.jpg",
+      "Smith_Machine_Stiff-Legged_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "髋内收",
+    "id": "Thigh_Adductor",
+    "images": [
+      "Thigh_Adductor/0.jpg",
+      "Thigh_Adductor/1.jpg"
+    ]
+  },
+  {
+    "name": "站姿提踵",
+    "id": "Standing_Calf_Raises",
+    "images": [
+      "Standing_Calf_Raises/0.jpg",
+      "Standing_Calf_Raises/1.jpg"
+    ]
+  },
+  {
+    "name": "史密斯提踵",
+    "id": "Smith_Machine_Calf_Raise",
+    "images": [
+      "Smith_Machine_Calf_Raise/0.jpg",
+      "Smith_Machine_Calf_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "腿举机提踵",
+    "id": "Calf_Press_On_The_Leg_Press_Machine",
+    "images": [
+      "Calf_Press_On_The_Leg_Press_Machine/0.jpg",
+      "Calf_Press_On_The_Leg_Press_Machine/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃站姿提踵",
+    "id": "Standing_Dumbbell_Calf_Raise",
+    "images": [
+      "Standing_Dumbbell_Calf_Raise/0.jpg",
+      "Standing_Dumbbell_Calf_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃单腿坐姿提踵",
+    "id": "Dumbbell_Seated_One-Leg_Calf_Raise",
+    "images": [
+      "Dumbbell_Seated_One-Leg_Calf_Raise/0.jpg",
+      "Dumbbell_Seated_One-Leg_Calf_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "杠铃早安式",
+    "id": "Good_Morning",
+    "images": [
+      "Good_Morning/0.jpg",
+      "Good_Morning/1.jpg"
+    ]
+  },
+  {
+    "name": "杠铃臀桥",
+    "id": "Barbell_Glute_Bridge",
+    "images": [
+      "Barbell_Glute_Bridge/0.jpg",
+      "Barbell_Glute_Bridge/1.jpg"
+    ]
+  },
+  {
+    "name": "单腿臀桥",
+    "id": "Single_Leg_Glute_Bridge",
+    "images": [
+      "Single_Leg_Glute_Bridge/0.jpg",
+      "Single_Leg_Glute_Bridge/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索拉臀",
+    "id": "Pull_Through",
+    "images": [
+      "Pull_Through/0.jpg",
+      "Pull_Through/1.jpg"
+    ]
+  },
+  {
+    "name": "反向背伸",
+    "id": "Reverse_Hyperextension",
+    "images": [
+      "Reverse_Hyperextension/0.jpg",
+      "Reverse_Hyperextension/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃登阶",
+    "id": "Dumbbell_Step_Ups",
+    "images": [
+      "Dumbbell_Step_Ups/0.jpg",
+      "Dumbbell_Step_Ups/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃后撤箭步蹲",
+    "id": "Dumbbell_Rear_Lunge",
+    "images": [
+      "Dumbbell_Rear_Lunge/0.jpg",
+      "Dumbbell_Rear_Lunge/1.jpg"
+    ]
+  },
+  {
+    "name": "单腿壶铃硬拉",
+    "id": "Kettlebell_One-Legged_Deadlift",
+    "images": [
+      "Kettlebell_One-Legged_Deadlift/0.jpg",
+      "Kettlebell_One-Legged_Deadlift/1.jpg"
+    ]
+  },
+  {
+    "name": "单臂壶铃摆动",
+    "id": "One-Arm_Kettlebell_Swings",
+    "images": [
+      "One-Arm_Kettlebell_Swings/0.jpg",
+      "One-Arm_Kettlebell_Swings/1.jpg"
+    ]
+  },
+  {
+    "name": "跪姿后踢腿",
+    "id": "Glute_Kickback",
+    "images": [
+      "Glute_Kickback/0.jpg",
+      "Glute_Kickback/1.jpg"
+    ]
+  },
+  {
+    "name": "臀腿挺身",
+    "id": "Glute_Ham_Raise",
+    "images": [
+      "Glute_Ham_Raise/0.jpg",
+      "Glute_Ham_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索髋内收",
+    "id": "Cable_Hip_Adduction",
+    "images": [
+      "Cable_Hip_Adduction/0.jpg",
+      "Cable_Hip_Adduction/1.jpg"
+    ]
+  },
+  {
+    "name": "器械卷腹",
+    "id": "Ab_Crunch_Machine",
+    "images": [
+      "Ab_Crunch_Machine/0.jpg",
+      "Ab_Crunch_Machine/1.jpg"
+    ]
+  },
+  {
+    "name": "健腹轮",
+    "id": "Ab_Roller",
+    "images": [
+      "Ab_Roller/0.jpg",
+      "Ab_Roller/1.jpg"
+    ]
+  },
+  {
+    "name": "反向卷腹",
+    "id": "Reverse_Crunch",
+    "images": [
+      "Reverse_Crunch/0.jpg",
+      "Reverse_Crunch/1.jpg"
+    ]
+  },
+  {
+    "name": "仰卧举腿",
+    "id": "Flat_Bench_Lying_Leg_Raise",
+    "images": [
+      "Flat_Bench_Lying_Leg_Raise/0.jpg",
+      "Flat_Bench_Lying_Leg_Raise/1.jpg"
+    ]
+  },
+  {
+    "name": "双杠屈膝举腿",
+    "id": "Knee_Hip_Raise_On_Parallel_Bars",
+    "images": [
+      "Knee_Hip_Raise_On_Parallel_Bars/0.jpg",
+      "Knee_Hip_Raise_On_Parallel_Bars/1.jpg"
+    ]
+  },
+  {
+    "name": "俄罗斯转体",
+    "id": "Russian_Twist",
+    "images": [
+      "Russian_Twist/0.jpg",
+      "Russian_Twist/1.jpg"
+    ]
+  },
+  {
+    "name": "绳索伐木",
+    "id": "Standing_Cable_Wood_Chop",
+    "images": [
+      "Standing_Cable_Wood_Chop/0.jpg",
+      "Standing_Cable_Wood_Chop/1.jpg"
+    ]
+  },
+  {
+    "name": "帕洛夫抗旋转",
+    "id": "Pallof_Press",
+    "images": [
+      "Pallof_Press/0.jpg",
+      "Pallof_Press/1.jpg"
+    ]
+  },
+  {
+    "name": "下斜卷腹",
+    "id": "Decline_Crunch",
+    "images": [
+      "Decline_Crunch/0.jpg",
+      "Decline_Crunch/1.jpg"
+    ]
+  },
+  {
+    "name": "空中自行车",
+    "id": "Air_Bike",
+    "images": [
+      "Air_Bike/0.jpg",
+      "Air_Bike/1.jpg"
+    ]
+  },
+  {
+    "name": "健身球卷腹",
+    "id": "Crunch_-_Legs_On_Exercise_Ball",
+    "images": [
+      "Crunch_-_Legs_On_Exercise_Ball/0.jpg",
+      "Crunch_-_Legs_On_Exercise_Ball/1.jpg"
+    ]
+  },
+  {
+    "name": "哑铃侧屈",
+    "id": "Dumbbell_Side_Bend",
+    "images": [
+      "Dumbbell_Side_Bend/0.jpg",
+      "Dumbbell_Side_Bend/1.jpg"
+    ]
+  },
+  {
+    "name": "坐姿绳索卷腹",
+    "id": "Cable_Seated_Crunch",
+    "images": [
+      "Cable_Seated_Crunch/0.jpg",
+      "Cable_Seated_Crunch/1.jpg"
+    ]
+  },
+  {
+    "name": "登山跑",
+    "id": "Mountain_Climbers",
+    "images": [
+      "Mountain_Climbers/0.jpg",
+      "Mountain_Climbers/1.jpg"
+    ]
+  },
+  {
+    "name": "椭圆机",
+    "id": "Elliptical_Trainer",
+    "images": [
+      "Elliptical_Trainer/0.jpg",
+      "Elliptical_Trainer/1.jpg"
+    ]
+  },
+  {
+    "name": "爬楼机",
+    "id": "Stairmaster",
+    "images": [
+      "Stairmaster/0.jpg",
+      "Stairmaster/1.jpg"
+    ]
+  },
+  {
+    "name": "划船机",
+    "id": "Rowing_Stationary",
+    "images": [
+      "Rowing_Stationary/0.jpg",
+      "Rowing_Stationary/1.jpg"
+    ]
+  },
+  {
+    "name": "跑步机快跑",
+    "id": "Running_Treadmill",
+    "images": [
+      "Running_Treadmill/0.jpg",
+      "Running_Treadmill/1.jpg"
+    ]
+  },
+  {
+    "name": "跳绳",
+    "id": "Rope_Jumping",
+    "images": [
+      "Rope_Jumping/0.jpg",
+      "Rope_Jumping/1.jpg"
+    ]
+  },
+  {
+    "name": "战绳",
+    "id": "Battling_Ropes",
+    "images": [
+      "Battling_Ropes/0.jpg",
+      "Battling_Ropes/1.jpg"
+    ]
+  },
+  {
+    "name": "雪橇推行",
+    "id": "Sled_Push",
+    "images": [
+      "Sled_Push/0.jpg",
+      "Sled_Push/1.jpg"
+    ]
+  },
+  {
+    "name": "跳箱",
+    "id": "Front_Box_Jump",
+    "images": [
+      "Front_Box_Jump/0.jpg",
+      "Front_Box_Jump/1.jpg"
+    ]
+  }
+]
